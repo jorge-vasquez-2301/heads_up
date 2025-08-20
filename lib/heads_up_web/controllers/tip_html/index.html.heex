@@ -1,0 +1,10 @@
+<div class="tips">
+  <h1>Safety Tips {@emojis}</h1>
+  <ol>
+    <%= for %{id: id, text: text} <- @tips do %>
+      <li>
+        <a href={~p"/tips/#{id}"}>{text}</a>
+      </li>
+    <% end %>
+  </ol>
+</div>
